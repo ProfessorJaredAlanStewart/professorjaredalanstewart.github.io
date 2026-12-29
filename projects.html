@@ -1885,5 +1885,58 @@ footer a:hover { text-decoration: underline; }
     fade();
 })();
 </script>
+<!-- Ol' Stew says howdy: he rises from the bottom of the screen, stays three
+     seconds, and goes back down. Decorative only: hidden from screen readers,
+     never blocks a click, and skipped entirely for visitors who ask for
+     reduced motion. To turn it off, delete this comment, style and script. -->
+<style>
+.stew-peek {
+    position: fixed; right: clamp(12px, 6vw, 90px); bottom: 0;
+    width: clamp(170px, 24vw, 300px);
+    z-index: 90; pointer-events: none;
+    transform: translateY(112%);
+}
+.stew-peek img {
+    display: block; width: 100%; height: auto;
+    transform-origin: 50% 100%;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28));
+}
+.stew-peek.go { animation: stew-peek 4.4s both; }
+.stew-peek.go img { animation: stew-rock 1s ease-in-out 0.7s 3; }
+@keyframes stew-peek {
+    0%   { transform: translateY(112%); animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.15); }
+    16%  { transform: translateY(0);    animation-timing-function: linear; }
+    84%  { transform: translateY(0);    animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4); }
+    100% { transform: translateY(112%); }
+}
+@keyframes stew-rock {
+    0%, 100% { transform: rotate(0deg); }
+    25%      { transform: rotate(-2.5deg); }
+    75%      { transform: rotate(2.5deg); }
+}
+</style>
+<script>
+(function () {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'stew-peek';
+    wrap.setAttribute('aria-hidden', 'true');
+    var img = new Image();
+    img.alt = '';
+    img.width = 560; img.height = 518;
+    img.src = 'ol-stew-horse.webp';
+    wrap.appendChild(img);
+    function go() {
+        document.body.appendChild(wrap);
+        wrap.addEventListener('animationend', function (e) { if (e.target === wrap) wrap.remove(); });
+        requestAnimationFrame(function () { requestAnimationFrame(function () { wrap.classList.add('go'); }); });
+    }
+    function start() {
+        var ready = img.decode ? img.decode() : Promise.resolve();
+        ready.then(function () { setTimeout(go, 600); }, function () { /* image failed: skip the joke */ });
+    }
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+})();
+</script>
 </body>
 </html>
