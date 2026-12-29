@@ -99,3 +99,12 @@ pages now serve .webp.
 - "Show Up" added to the nav on all four existing pages; the new page's nav
   highlights itself in gold like the others.
 - sitemap.xml updated with the new URL.
+
+
+## Ol' Stew on the Projects page (Dec. 29, 2026)
+- On projects.html, Ol' Stew rises from the bottom of the screen on his rocking
+  horse about half a second after the page loads, stays three seconds, and goes
+  back down. New image: ol-stew-horse.webp.
+- Decorative only: aria-hidden, pointer-events off, removed from the page when
+  it finishes, and skipped for visitors with reduced motion turned on.
+- To remove it, delete the marked block just above `</body>`.
