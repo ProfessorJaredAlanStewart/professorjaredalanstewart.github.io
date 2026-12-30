@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Fort Worth Is Arguing About: A Primer on Local Issues &middot; Jared Alan Stewart</title>
+<meta name="description" content="A plain-language primer on nine issues shaping Fort Worth politics: taxes, growth, data centers, housing, policing, the jail, flooding, transit, and schools.">
+<link rel="canonical" href="https://jaredalanstewart.com/fort-worth-issues.html">
+<meta name="theme-color" content="#241341">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaredalanstewart.com/fort-worth-issues.html">
+<meta property="og:title" content="What Fort Worth Is Arguing About">
+<meta property="og:description" content="A plain-language primer on nine issues shaping Fort Worth politics: taxes, growth, data centers, housing, policing, the jail, flooding, transit, and schools.">
+<meta property="og:image" content="https://jaredalanstewart.com/og-fw-city-hall.jpg">
+<meta property="og:image:alt" content="Professor Jared Alan Stewart in front of Fort Worth City Hall">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://jaredalanstewart.com/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #1a2744;
+    --navy-deep: #131d33;
+    --ink: #1e293b;
+    --warm: #92400e;
+    --amber: #d97706;
+    --gold: #FFC700;
+    --cream: #fefbf4;
+    --paper: #faf6ec;
+    --sand: #e8e0d0;
+    --rule: #d4cabb;
+    --muted: #6b7280;
+    --oxblood: #7f1d1d;
+    --green-accent: #15803d;
+    --plum-deepest: #241341;
+    --plum-deep: #38215f;
+    --plum: #4B2E83;
+    --plum-mid: #5d3a9e;
+    --heritage: #B7A57A;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+img { height: auto; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.7;
+    font-size: 17px;
+    overflow-x: hidden;
+}
+::selection { background: var(--gold); color: var(--navy); }
+a { color: var(--plum); }
+
+.skip-link {
+    position: absolute; left: -9999px; top: 0; z-index: 999;
+    background: var(--gold); color: var(--navy);
+    font-weight: 700; padding: 12px 22px; text-decoration: none;
+}
+.skip-link:focus { left: 12px; top: 12px; }
+
+.topbar {
+    background: var(--plum-deep);
+    color: rgba(255,255,255,0.65);
+    font-size: 13px;
+    padding: 9px 20px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 500;
+}
+.topbar span { color: var(--gold); }
+
+.quicknav {
+    background: var(--plum-deepest);
+    border-bottom: 1px solid rgba(255,199,0,0.28);
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 4px 18px rgba(20,8,40,0.35);
+}
+.quicknav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: center;
+    gap: 6px; padding: 0 16px;
+    overflow-x: auto; scrollbar-width: none;
+}
+.quicknav-inner::-webkit-scrollbar { display: none; }
+/* --- nav: pinned brand, overflow-safe centering, scroll fade (Aug 2026) --- */
+.quicknav { display: flex; align-items: stretch; }
+.quicknav::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; bottom: 0;
+    width: 42px;
+    background: linear-gradient(90deg, rgba(36,19,65,0), var(--plum-deepest));
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+    z-index: 1;
+}
+.quicknav.qn-overflow-right::after { opacity: 1; }
+.quicknav-inner {
+    flex: 1 1 auto;
+    min-width: 0;
+    justify-content: flex-start;
+}
+.quicknav-inner > :first-child { margin-inline-start: auto; }
+.quicknav-inner > :last-child { margin-inline-end: auto; }
+.quicknav .qn-brand {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 15px;
+    color: var(--gold);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    border-right: 1px solid rgba(255,199,0,0.28);
+    transition: background 0.2s;
+}
+.quicknav .qn-brand::after { content: none; }
+.quicknav .qn-brand:hover { background: rgba(255,199,0,0.08); }
+.quicknav .qn-brand .qn-star { font-size: 10px; }
+.quicknav a[aria-current] { color: var(--gold); }
+/* --- end nav enhancements --- */
+.entry-body ol.steps { margin: 10px 0 12px; padding-left: 22px; }
+.entry-body ol.steps li { margin-bottom: 7px; }
+.entry-body ul.steps { list-style: none; margin: 10px 0 4px; padding-left: 0; }
+.entry-body ul.steps li { margin-bottom: 7px; }
+.verified-note { font-size: 0.85rem; font-style: italic; color: var(--muted); }
+.verified-note a { color: var(--warm); }
+.quicknav a {
+    color: rgba(255,255,255,0.78);
+    font-size: 15px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    text-decoration: none; padding: 14px 13px;
+    white-space: nowrap; position: relative; flex-shrink: 0;
+    transition: color 0.2s;
+}
+.quicknav a:hover { color: var(--gold); }
+.quicknav .sep { color: rgba(255,199,0,0.45); font-size: 9px; flex-shrink: 0; user-select: none; }
+
+.page-hero { position: relative; background: var(--plum-deep); color: #fff; padding: 70px 24px 60px; overflow: hidden; text-align: center; }
+.page-hero::after { content: ''; position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events: none; }
+.page-hero .ph-star { position: absolute; right: -90px; top: -90px; width: 360px; height: 360px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 3 L61.8 36.2 L97.6 36.2 L68.9 57.6 L79.4 90.5 L50 70 L20.6 90.5 L31.1 57.6 L2.4 36.2 L38.2 36.2 Z' fill='%23FFC700'/%3E%3C/svg%3E") no-repeat center / contain; opacity: 0.06; pointer-events: none; }
+.page-hero .ph-inner { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+.page-hero .ph-kicker { color: var(--gold); font-size: 16px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 16px; }
+.page-hero h1 { font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin-bottom: 14px; }
+.page-hero h1 em { font-style: italic; color: var(--gold); }
+.page-hero p { color: rgba(255,255,255,0.82); font-size: 1.08rem; max-width: 640px; margin: 0 auto; }
+
+.guide-wrap { max-width: 880px; margin: 0 auto; padding: 54px 28px 30px; }
+
+.guide-intro { max-width: 760px; margin: 0 auto 14px; }
+.guide-intro p { margin-bottom: 16px; }
+.guide-intro .law-note {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--gold);
+    border-radius: 6px;
+    padding: 16px 20px;
+    font-size: 0.95rem;
+    margin: 22px 0 8px;
+}
+.law-note strong { color: var(--navy); }
+
+/* table of contents */
+.guide-toc {
+    display: flex; flex-wrap: wrap; gap: 9px;
+    justify-content: center;
+    margin: 30px auto 10px;
+    max-width: 760px;
+}
+.guide-toc a {
+    font-size: 0.84rem; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    text-decoration: none;
+    color: var(--plum);
+    background: white;
+    border: 1.5px solid var(--rule);
+    border-radius: 999px;
+    padding: 7px 16px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+.guide-toc a:hover { border-color: var(--plum); transform: translateY(-2px); }
+
+/* entry cards */
+.entry {
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    margin: 34px 0;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(26,39,68,0.06);
+    scroll-margin-top: 70px;
+}
+.entry-head {
+    display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+    padding: 22px 28px 0;
+}
+.entry-head h2 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 1.45rem;
+    color: var(--navy);
+}
+.entry-level {
+    font-size: 12.5px; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    padding: 3px 10px; border-radius: 999px;
+    white-space: nowrap;
+}
+.lvl-city { color: var(--plum); background: rgba(75,46,131,0.08); border: 1px solid rgba(75,46,131,0.25); }
+.lvl-county { color: var(--warm); background: rgba(146,64,14,0.07); border: 1px solid rgba(146,64,14,0.25); }
+.lvl-school { color: var(--green-accent); background: rgba(21,128,61,0.07); border: 1px solid rgba(21,128,61,0.25); }
+.lvl-state { color: var(--oxblood); background: rgba(127,29,29,0.06); border: 1px solid rgba(127,29,29,0.22); }
+.entry-body { padding: 14px 28px 24px; }
+.entry-body > p { margin-bottom: 14px; }
+.fact-rows { margin: 14px 0 16px; border-top: 1px solid var(--rule); }
+.fact-row {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 14px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.95rem;
+}
+.fact-row dt {
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--warm);
+    padding-top: 3px;
+}
+.fact-row dd { color: var(--ink); }
+.pro-tip {
+    background: var(--paper);
+    border-radius: 6px;
+    padding: 13px 18px;
+    font-size: 0.92rem;
+    color: var(--ink);
+    margin-top: 14px;
+}
+.pro-tip strong { color: var(--plum); }
+.cap-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--warm);
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 2px;
+}
+.cap-link:hover { color: var(--navy); }
+
+/* level badges: new layers */
+.lvl-federal { color: var(--navy); background: rgba(26,39,68,0.07); border: 1px solid rgba(26,39,68,0.3); }
+.lvl-special { color: #6b5b2e; background: rgba(183,165,122,0.18); border: 1px solid rgba(183,165,122,0.6); }
+.lvl-any { color: var(--muted); background: rgba(107,114,128,0.08); border: 1px solid rgba(107,114,128,0.3); }
+
+/* task finder label */
+.guide-toc .toc-label {
+    flex-basis: 100%; text-align: center;
+    font-size: 13px; font-weight: 800;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--warm); margin-bottom: 2px;
+}
+
+/* part dividers: the page is organized by layer of government */
+.part-divider {
+    display: flex; align-items: center; gap: 16px;
+    margin: 50px 0 -8px;
+    scroll-margin-top: 70px;
+}
+.part-divider::before, .part-divider::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+.part-divider span {
+    font-size: 13px; font-weight: 800;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    white-space: nowrap;
+}
+.pd-city span { color: var(--plum); }
+.pd-county span { color: var(--warm); }
+.pd-school span { color: var(--green-accent); }
+.pd-state span { color: var(--oxblood); }
+.pd-federal span { color: var(--navy); }
+.pd-any span { color: var(--muted); }
+
+/* who-does-what lookup map */
+.wdw-map { border-top: 1px solid var(--rule); margin: 14px 0 16px; }
+.map-row {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 8px 16px;
+    padding: 11px 0; border-bottom: 1px solid var(--rule);
+    font-size: 0.95rem;
+}
+.map-row .map-q { flex: 1 1 260px; }
+a.entry-level { text-decoration: none; }
+a.entry-level:hover { text-decoration: underline; }
+#poll-worker { scroll-margin-top: 80px; }
+
+/* checklist */
+.checklist {
+    background: var(--plum-deepest);
+    color: rgba(255,255,255,0.85);
+    border-radius: 10px;
+    padding: 30px 32px;
+    margin: 44px 0;
+}
+.checklist h2 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    color: #fff;
+    font-size: 1.35rem;
+    margin-bottom: 6px;
+}
+.checklist .ck-sub { color: var(--gold); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 18px; }
+.checklist ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.checklist li { position: relative; padding-left: 36px; font-size: 0.97rem; line-height: 1.6; }
+.checklist li::before {
+    content: '';
+    position: absolute; left: 0; top: 4px;
+    width: 18px; height: 18px;
+    border: 2px solid var(--gold);
+    border-radius: 3px;
+}
+.checklist li strong { color: #fff; }
+
+.verify-note {
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-style: italic;
+    max-width: 640px;
+    margin: 10px auto 50px;
+}
+
+footer {
+    background: var(--navy-deep);
+    color: rgba(255,255,255,0.75);
+    text-align: center;
+    padding: 46px 24px 38px;
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+footer a { color: var(--gold); text-decoration: none; }
+footer .footer-quote {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+    margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+    .fact-row { grid-template-columns: 1fr; gap: 2px; }
+    .entry-head, .entry-body { padding-left: 20px; padding-right: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+.issue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px;margin:22px 0 10px}
+.issue-grid a{display:block;background:#fff;border:1px solid var(--rule);border-left:4px solid var(--gold);border-radius:6px;padding:13px 16px;text-decoration:none;color:var(--ink);font-size:.93rem;line-height:1.45}
+.issue-grid a:hover,.issue-grid a:focus-visible{border-color:var(--plum)}
+.issue-grid b{display:block;color:var(--plum);font-size:1.02rem}
+.big-q{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;color:var(--plum);font-size:1.06rem;line-height:1.55}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.side{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:15px 18px;font-size:.95rem;line-height:1.6}
+.side h3,.fig h3{font-size:.95rem;color:var(--navy);margin-bottom:6px;line-height:1.35}
+.fig{border:1px solid var(--rule);border-radius:6px;padding:16px 18px;margin:18px 0;background:#fff}
+.bar-row{display:grid;grid-template-columns:190px 1fr 92px;gap:12px;align-items:center;font-size:.9rem;margin:7px 0;line-height:1.35}
+.track{display:block;height:16px;background:var(--paper);border-radius:3px;position:relative;overflow:hidden}
+.track i{position:absolute;top:0;bottom:0;background:var(--plum);border-radius:3px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.bar-row .v{font-weight:700;text-align:right;color:var(--navy)}
+.fig small{display:block;color:#5b6270;font-size:.85rem;margin-top:8px;line-height:1.5}
+.srcs{font-size:.86rem;color:#5b6270;margin-top:15px;border-top:1px solid var(--rule);padding-top:10px;line-height:1.6}
+.steps-list{padding-left:22px}.steps-list li{margin-bottom:9px}
+.entry-body h3.sub{color:var(--navy);font-size:1.05rem;margin:16px 0 4px}
+@media(max-width:640px){.sides{grid-template-columns:1fr}.bar-row{grid-template-columns:1fr 92px}.bar-row .track{grid-column:1/-1;grid-row:2}}
+@media print{.quicknav,.topbar,.skip-link,.issue-grid{display:none}.page-hero{background:#fff;color:#000;padding:10px}.page-hero h1,.page-hero h1 em,.page-hero p,.page-hero .ph-kicker{color:#000}.entry{box-shadow:none}.sides,.fig,.fact-row{break-inside:avoid}.checklist{background:#fff;color:#000;border:1px solid #000}.checklist h2,.checklist .ck-sub,.checklist li strong{color:#000}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="topbar">Fort Worth, Texas &nbsp;&middot;&nbsp; <span aria-hidden="true">★</span> &nbsp;&middot;&nbsp; Civic Education, Open to All</div>
+<nav class="quicknav" aria-label="Site navigation">
+    <a class="qn-brand" href="https://jaredalanstewart.com/" aria-label="Back to homepage"><span class="qn-star" aria-hidden="true">★</span>Home</a>
+    <div class="quicknav-inner">
+        <a href="https://jaredalanstewart.com/projects.html">My Projects</a><span class="sep" aria-hidden="true">★</span>
+        <a href="https://jaredalanstewart.com/cv.html">CV</a><span class="sep" aria-hidden="true">★</span>
+        <a href="https://jaredalanstewart.com/in-the-wild.html">In the Wild</a><span class="sep" aria-hidden="true">★</span>
+        <a href="https://jaredalanstewart.com/show-up-fort-worth.html">Show Up</a><span class="sep" aria-hidden="true">★</span>
+        <a href="https://jaredalanstewart.com/#contact">Contact</a>
+    </div>
+</nav>
+<header class="page-hero"><div class="ph-star"></div><div class="ph-inner">
+    <div class="ph-kicker">An Issues Primer</div>
+    <h1>What Fort Worth Is <em>Arguing&nbsp;About</em></h1>
+    <p>Nine local issues, both sides of each, and who gets to&nbsp;decide.</p>
+</div></header>
+<main id="main" class="guide-wrap">
+    <div class="guide-intro">
+        <p>National politics gets the attention. Local politics gets the potholes, the rent, the police, and the water bill. This page walks you through nine arguments happening in Fort Worth right now. You do not need any background.</p>
+        <p>Every issue follows the same pattern: what is happening, the strongest case on each side, who has the power to decide, and what to watch next. You will not find my opinion here. Your job is to build your own.</p>
+        <div class="law-note"><strong>Four questions that unlock any local fight.</strong> Who decides? Who pays? Who benefits, and who bears the cost? What would have to be given up to do it?</div>
+        <p class="verified-note">Facts checked December 30, 2026. Local news moves quickly, so check the linked sources for updates. Spot something out of date? <a href="mailto:jared.stewart@tccd.edu">Email me</a>.</p>
+    </div>
+    <nav class="issue-grid" aria-label="Issues on this page"><a href="#money"><b>Taxes and budget</b>Charge more or do less?</a><a href="#growth"><b>Growth and roads</b>Who pays for new streets?</a><a href="#data-centers"><b>Data centers</b>Good neighbors or not?</a><a href="#housing"><b>Housing</b>Who can afford to stay?</a><a href="#police"><b>Policing</b>Who checks the police?</a><a href="#jail"><b>Jail and immigration</b>What does the county owe?</a><a href="#water"><b>Flooding</b>What is Panther Island for?</a><a href="#transit"><b>Transit</b>Wide reach or full buses?</a><a href="#schools"><b>Schools</b>Who should be in charge?</a></nav>
+
+    <article class="entry" id="money">
+        <div class="entry-head"><h2>Taxes and the city budget</h2><span class="entry-level lvl-city">City</span></div>
+        <div class="entry-body">
+            <p class="big-q">Costs keep rising. Should the city charge more, or do less?</p>
+            <p>In 2026 the city faced a $94 million gap in its general fund, the account that pays for police, fire, parks, and libraries. In September the council passed the budget unanimously, then split 7&ndash;4 on the property tax rate that pays for it. The rate went from 67 cents to about 70.6 cents per $100 of property value.</p><p>Here is the part that confuses people: the rate went up, but the city says the tax bill on an average home went <em>down</em> about $8, because the average home was valued lower. City fees for water, trash, and drainage went up about $7 a month. So whether your costs rose depends on which line you read.</p><p>Why would a booming city run short? One reason officials gave is that the appraisal district has not revalued homes since 2024, so tax revenue stalled while costs kept climbing.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for the higher rate</h3>City Manager Jay Chapa said that without it, staff would have needed another $34 million in cuts. Council members had spent the summer pushing back on proposed cuts to services such as parks and libraries, and restoring them cost money.</div>
+                <div class="side"><h3>The case against it</h3>Michael Crain, Macy Hill, Chris Jamieson, and Charlie Lauersdorf voted no. The debate turned on whether the city had cut enough first. Lauersdorf questioned items such as leadership training and some six-figure contracts.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The city council adopts the budget and tax rate each September. The city manager drafts both. State law limits how far the rate can rise before voters must approve it.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>New home appraisals in April 2027, then the next city budget proposal in August.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> A council member votes for the budget but against the tax that funds it. Is that a contradiction, or a fair way to say "spend less"?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.fortworthtexas.gov/departments/the-fwlab/property-tax" target="_blank" rel="noopener">City of Fort Worth</a> &middot; <a href="https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-officials-pass-4-35b-budget-approve-property-tax-rate-increase/" target="_blank" rel="noopener">Community Impact</a> &middot; <a href="https://www.cbsnews.com/texas/news/fort-worth-2027-budget-approval-9-16-2026/" target="_blank" rel="noopener">CBS Texas</a> &middot; <a href="https://fortworthreport.org/2026/09/15/fort-worth-reconciles-public-safety-increases-lower-tax-bill-with-1-1b-general-budget/" target="_blank" rel="noopener">Fort Worth Report</a></p>
+        </div>
+    </article>
+    <article class="entry" id="growth">
+        <div class="entry-head"><h2>Growth, roads, and borrowing</h2><span class="entry-level lvl-city">City</span></div>
+        <div class="entry-body">
+            <p class="big-q">A city that adds a small town every year has to build for it. Who pays, and which neighborhoods go first?</p>
+            <p>Fort Worth had 1,028,117 residents in July 2025, about 19,500 more than the year before. It is now the tenth-largest city in the country. New neighborhoods need streets, fire stations, and parks. Older ones are still waiting on repairs.</p><p>Cities usually pay for big projects with <strong>bonds</strong>: voters approve borrowing, and property taxes pay it back over many years. In May 2026, voters approved all six parts of an $845 million bond package, the largest in city history. Only about 22,500 people voted on it in Tarrant County.</p><div class="fig"><h3>Where the $845 million goes</h3><div class="bar-row"><span>Streets and mobility</span><span class="track" aria-hidden="true"><i style="left:0%;width:100.0%"></i></span><span class="v">$511M</span></div><div class="bar-row"><span>Parks and open space</span><span class="track" aria-hidden="true"><i style="left:0%;width:36.2%"></i></span><span class="v">$185M</span></div><div class="bar-row"><span>Police, fire, 911 facilities</span><span class="track" aria-hidden="true"><i style="left:0%;width:12.5%"></i></span><span class="v">$64M</span></div><div class="bar-row"><span>Animal shelter</span><span class="track" aria-hidden="true"><i style="left:0%;width:11.7%"></i></span><span class="v">$60M</span></div><div class="bar-row"><span>Libraries</span><span class="track" aria-hidden="true"><i style="left:0%;width:2.9%"></i></span><span class="v">$15M</span></div><div class="bar-row"><span>Affordable housing</span><span class="track" aria-hidden="true"><i style="left:0%;width:2.0%"></i></span><span class="v">$10M</span></div><small>2026 bond propositions A through F, approved May 2, 2026. Rounded to the nearest million.</small></div>
+            <div class="sides">
+                <div class="side"><h3>The case for borrowing</h3>Streets last for decades, so it is fair for the people who use them over those decades to share the cost. Waiting usually means higher prices and worse roads.</div>
+                <div class="side"><h3>The case for caution</h3>Debt has to be repaid with interest, and it commits future budgets. About 40 percent of Tarrant County voters opposed the street proposition. A second worry is fairness: fast-growing edges and older neighborhoods compete for the same dollars.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>Voters approve bonds. The council decides what goes on the ballot. The city manager's staff builds the projects.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>Which bond projects start first, and in which council districts.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> If you had $100 to split between a new road on the edge of town and repairs in an older neighborhood, how would you divide it, and what is your rule?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html" target="_blank" rel="noopener">U.S. Census Bureau</a> &middot; <a href="https://www.fortworthtexas.gov/about/population" target="_blank" rel="noopener">City population page</a> &middot; <a href="https://www.connectfw.com/2026-bond" target="_blank" rel="noopener">2026 bond propositions</a> &middot; <a href="https://fortworthreport.org/2026/05/02/845m-bond-election-to-be-decided-by-fort-worth-voters-may-2/" target="_blank" rel="noopener">Fort Worth Report</a> &middot; <a href="https://www.yahoo.com/news/articles/fort-worth-voters-appear-approve-001221208.html" target="_blank" rel="noopener">Star-Telegram via Yahoo</a></p>
+        </div>
+    </article>
+    <article class="entry" id="data-centers">
+        <div class="entry-head"><h2>Data centers</h2><span class="entry-level lvl-city">City</span></div>
+        <div class="entry-body">
+            <p class="big-q">They pay a lot of tax and hire few people. Are they good neighbors?</p>
+            <p>Data centers are warehouses full of computers that run websites, video, and artificial intelligence. Fort Worth has four developments with ten buildings, one more under construction, and others proposed. Residents have raised concerns about noise, water, electricity, and how close the buildings sit to homes.</p><p>In August 2026 the council voted unanimously to <em>start</em> the legal process for a 90-day <strong>moratorium</strong>, a temporary pause on new applications. It is not in effect yet. State law requires two public hearings and two votes first. A city commission has also sent the council 19 recommendations, including a buffer of at least 350 feet from homes and other sensitive places.</p><div class="fig"><h3>Estimated water use per 100 acres, each month</h3><div class="bar-row"><span>Data center, closed-loop cooling</span><span class="track" aria-hidden="true"><i style="left:5%;width:11.7%"></i></span><span class="v">0.3&ndash;1M gal</span></div><div class="bar-row"><span>Single-family homes</span><span class="track" aria-hidden="true"><i style="left:0%;width:33.3%"></i></span><span class="v">2M gal</span></div><div class="bar-row"><span>Data center, evaporative cooling</span><span class="track" aria-hidden="true"><i style="left:66.7%;width:33.3%"></i></span><span class="v">4&ndash;6M gal</span></div><small>City of Fort Worth estimates. Bars for data centers show a range. New data centers on city water must now use closed-loop cooling.</small></div>
+            <div class="sides">
+                <div class="side"><h3>The case for welcoming them</h3>The city says data centers paid more than $83 million in property taxes over five years. In 2024 that matched the taxes from about 8,300 average homes, and the city projects it will match more than 22,700 homes by 2030.</div>
+                <div class="side"><h3>The case for slowing down</h3>Speakers at the first hearing overwhelmingly backed a pause so rules could be written before more are built. Cooling that saves water can use more electricity in peak heat and make more noise. And the tax figure is a gross number, before any costs.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The council controls zoning, noise rules, city water, and tax incentives. It does <em>not</em> control the power grid (ERCOT and state regulators) or air permits (the state and the EPA). The pause would not stop projects already approved.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>The second hearing, tentatively January 12, 2027, and a final vote in February. The Legislature may also act this session.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> The city can regulate the building but not the power it uses. What does that tell you about the limits of local government?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.fortworthtexas.gov/departments/city-manager/datacenters" target="_blank" rel="noopener">City data center page</a> &middot; <a href="https://fortworthreport.org/2026/12/01/data-center-regulation-possible-by-early-2027-fort-worth-council-to-discuss/" target="_blank" rel="noopener">Fort Worth Report</a> &middot; <a href="https://www.datacenterfrontier.com/site-selection/article/55418546/fort-worths-data-center-test-engineering-the-right-to-build" target="_blank" rel="noopener">Data Center Frontier</a></p>
+        </div>
+    </article>
+    <article class="entry" id="housing">
+        <div class="entry-head"><h2>Housing and homelessness</h2><span class="entry-level lvl-city">City</span></div>
+        <div class="entry-body">
+            <p class="big-q">Can a city keep housing affordable while everyone wants to move in?</p>
+            <p>On one night in January 2026, volunteers counted 3,014 people experiencing homelessness in Tarrant and Parker counties, up 14 percent from the year before. Partnership Home, the agency that leads the count, also estimates the Fort Worth area is short about 6,550 rental units and 30,800 homes for sale.</p><p>The May 2026 bond included $10 million for affordable housing, the first time the city had ever asked voters to borrow for that purpose. The council had first considered $5 million. In September, Council Member Deborah Peoples objected that a program that helped tenants and landlords settle eviction cases had shut down.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for doing more</h3>Advocates argued the early $5 million proposal was too small, and that the city has to invest in affordable housing to prevent homelessness and keep the whole city healthy.</div>
+                <div class="side"><h3>The case for limits</h3>City staff aimed the bond at single-family homes, expecting voters would be more likely to support it. Others argue that private builders, not city budgets, must supply most new housing, and that the city helps most by making building faster and cheaper.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The council controls zoning, housing funds, and incentives. Much of the money comes from the federal government. Eviction cases are heard by elected justices of the peace.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>Results of the January 2027 homeless count, and how the $10 million gets spent.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> Zoning decides what can be built where. Would you support apartments on your block if they lowered rents across the city?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://partnershiphome.org/wp-content/uploads/2026/05/2026-FINAL-Partnership-Home-SOHA-Report-2.pdf" target="_blank" rel="noopener">Partnership Home 2026 report</a> &middot; <a href="https://fortworthreport.org/2026/01/10/housing-advocates-say-fort-worths-5m-bond-proposal-isnt-enough/" target="_blank" rel="noopener">Fort Worth Report, bond</a> &middot; <a href="https://fortworthreport.org/2026/09/16/fort-worth-has-made-strides-in-addressing-housing-affordability-but-challenges-remain/" target="_blank" rel="noopener">Fort Worth Report, progress</a></p>
+        </div>
+    </article>
+    <article class="entry" id="police">
+        <div class="entry-head"><h2>Policing and public safety</h2><span class="entry-level lvl-city">City</span></div>
+        <div class="entry-body">
+            <p class="big-q">Crime is down. What should policing look like next, and who checks the police?</p>
+            <p>Police report that overall crime fell more than 8 percent in the first three months of 2026 compared with a year earlier. The department is hiring to keep up with growth. Part of its money comes from a half-cent sales tax that voters renewed in 2020 for ten years.</p><p>The sharpest recent debate is over car chases. Fort Worth police chased drivers 998 times between April 2022 and April 2026. In the last two of those years, 148 of 409 chases ended in a crash. Since late 2026, a supervisor must get on the radio within about 60 seconds, or officers must end the chase.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for keeping chases</h3>Chief Eddie Garcia says chases help officers catch more than 200 people a year and that drivers who flee are responsible for most of the harm. The types of offenses that allow a chase did not change.</div>
+                <div class="side"><h3>The case for tighter limits</h3>Crashes in those two years injured 63 people, six of them motorists who had nothing to do with the chase. The family of a man killed in a March 2026 chase called the new rule a step in the right direction but still wants answers.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The police chief sets policy and answers to the city manager, not to voters directly. The council approves the budget. The city's Office of the Police Oversight Monitor reviews and recommends, and it recommended the 60-second rule.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>Whether the city pays for alternatives such as drones and GPS tags, and the police share of the next budget.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> A chase may catch a dangerous person or kill a bystander. What facts should a supervisor need in those first 60 seconds?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.wfaa.com/article/news/crime/fort-worth-police-chief-eddie-garcia-on-crime-drop-and-april-violence/287-751daceb-b117-4c25-9d05-d481d4ca1ad2" target="_blank" rel="noopener">WFAA, crime data</a> &middot; <a href="https://www.lawofficer.com/fort-worth-police-pursuit-policy/" target="_blank" rel="noopener">Law Officer, pursuit data</a> &middot; <a href="https://police.fortworthtexas.gov/CCPD" target="_blank" rel="noopener">Police sales tax district</a></p>
+        </div>
+    </article>
+    <article class="entry" id="jail">
+        <div class="entry-head"><h2>The county jail and immigration</h2><span class="entry-level lvl-county">County</span></div>
+        <div class="entry-body">
+            <p class="big-q">The county holds thousands of people, many not yet convicted. What does it owe them, and the public?</p>
+            <p>The jail belongs to Tarrant County, not the city, and an elected sheriff runs it. The number of deaths in custody fell from 17 in 2020 to 6 in 2025. Then in June 2026 four men died within 11 days, in custody or just after release, and the year's total had reached six by September 1. KERA counts more than 80 deaths since 2017.</p><p>The jail is also where local government meets immigration enforcement. Since 2017 the sheriff has taken part in a federal program called <strong>287(g)</strong>, which lets trained deputies check the immigration status of people booked into the jail. A state law that took effect in 2026 now requires sheriffs to seek these agreements.</p>
+            <div class="sides">
+                <div class="side"><h3>What the sheriff says</h3>Sheriff Bill Waybourn points to the long-term decline, says most deaths came from medical or natural causes, and says the jail added medical staff. His office notes that many people arrive with addiction or mental illness. Supporters of 287(g) say it focuses on people already arrested.</div>
+                <div class="side"><h3>What critics say</h3>Families and residents want independent investigations, better medical and mental health care, and faster answers. Critics of 287(g) say it spreads fear and mistrust in immigrant communities, and some have urged the county to resist the state requirement.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The sheriff runs the jail. The commissioners court funds it but cannot fire the sheriff. The state sets jail standards. Immigration law is federal.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>The new commissioners court, which takes office January 1, 2027. County Judge Alisa Simmons campaigned on more jail oversight and says the county budget has a structural deficit.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> Commissioners pay for the jail but do not run it. Is that a healthy check, or a way for everyone to point at someone else?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.kera.org/2026/03/12/tarrant-countys-jail-deaths-last-year-were-at-its-lowest-since-2020-sheriff-says/" target="_blank" rel="noopener">KERA, 2025 data</a> &middot; <a href="https://www.keranews.org/news/2026-07-14/tarrant-county-residents-protest-demand-accountability-over-junes-jail-deaths" target="_blank" rel="noopener">KERA, June deaths</a> &middot; <a href="https://www.keranews.org/news/2026-09-01/tarrant-county-residents-rally-to-protest-jail-deaths-days-after-woman-dies-in-custody" target="_blank" rel="noopener">KERA, September</a> &middot; <a href="https://fortworthreport.org/2026/02/10/tarrant-county-seeks-state-grant-to-support-ice-partnership/" target="_blank" rel="noopener">Fort Worth Report, 287(g)</a> &middot; <a href="https://www.kera.org/2026/12/09/a-structural-budget-deficit-tarrant-judge-elect-simmons-raises-concerns-over-budget-tax-rate/" target="_blank" rel="noopener">KERA, county budget</a></p>
+        </div>
+    </article>
+    <article class="entry" id="water">
+        <div class="entry-head"><h2>Flooding and Panther Island</h2><span class="entry-level lvl-special">Special district</span></div>
+        <div class="entry-body">
+            <p class="big-q">Is Panther Island flood control, real estate development, or both?</p>
+            <p>More pavement means faster runoff. Regional planners estimate flooding could cause about $2.3 billion in damage across western North Texas over the next 50 years. The city says it needs more than $1 billion for flood and drainage work, paid for largely by a monthly fee on property.</p><p>The biggest project is just north of downtown. A 1.5-mile channel will reroute part of the Trinity River, replace aging levees, and leave behind an island planned for homes, shops, and canals. It has been in the works for more than 20 years. Ground was broken on a park and canals in November 2026, and work on the first half of the channel is due to start in February 2027.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for it</h3>The water district says the channel will protect more than 2,400 acres of neighborhoods. Supporters add that new riverfront development will bring jobs and tax revenue to land that is hard to use now.</div>
+                <div class="side"><h3>The case against it</h3>Critics have long questioned the cost, now well over $1 billion, the decades of delay, and whether development goals drove the design. The southern half of the channel still needs more federal money to build.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>The Tarrant Regional Water District, whose board you elect, is the local sponsor. The U.S. Army Corps of Engineers builds the channel. Congress supplies most of the money. The city handles streets and zoning.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>Channel construction in February 2027, and the next round of federal funding.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> Most residents cannot name a single member of the water board. Does that matter for a project this large?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://fortworthreport.org/2026/10/22/central-city-flood-control-flows-ahead-with-2027-construction-date-development-agreements/" target="_blank" rel="noopener">Fort Worth Report, October</a> &middot; <a href="https://fortworthreport.org/2026/02/16/panther-island-bypass-project-moves-forward-as-trinity-river-dams-flood-storage-face-delays/" target="_blank" rel="noopener">Fort Worth Report, February</a> &middot; <a href="https://fortworthreport.org/2026/11/13/study-finds-flooding-could-cause-over-2b-in-damage-in-west-north-texas-over-next-50-years/" target="_blank" rel="noopener">KERA via Fort Worth Report</a> &middot; <a href="https://www.fortworthtexas.gov/departments/tpw/stormwater" target="_blank" rel="noopener">City stormwater page</a> &middot; <a href="https://pantherisland.com/assets/documents/251016_RFQ%20Final%20Draft_Updated.pdf" target="_blank" rel="noopener">Water district</a></p>
+        </div>
+    </article>
+    <article class="entry" id="transit">
+        <div class="entry-head"><h2>Buses, trains, and getting around</h2><span class="entry-level lvl-special">Special district</span></div>
+        <div class="entry-body">
+            <p class="big-q">When money is tight, do you run fewer routes with more riders, or reach more people at a higher cost?</p>
+            <p>Trinity Metro runs the buses, TEXRail, and an on-demand van service that works like a shared ride. Its main funding is a half-cent sales tax. Dallas's system gets a full cent. For 2027 the agency cut its budget by $17.8 million, to $204.5 million.</p><p>The hardest cut fell on the vans. Starting in January 2027, all six Fort Worth on-demand zones change and some areas lose service. Riders pay $2, but each trip costs the agency about $28.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for the cuts</h3>On the Southside, vans carried 2.7 riders an hour, compared with 7.1 on a bus route. The agency says keeping the vans as they were would have meant cutting bus routes that serve more people.</div>
+                <div class="side"><h3>The case against the cuts</h3>Riders on fixed incomes said they cannot afford Uber or Lyft, and some now face a walk of up to a mile. They also said late vans and app problems pushed people away and made ridership look worse than the need.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>Trinity Metro's appointed board sets routes and budgets. The half-cent tax was approved by voters.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>A review of fares in spring 2027.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> How do you get to campus, and what would you do if that option disappeared next month?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.kera.org/2026/11/19/this-will-affect-me-greatly-transit-users-question-rideshare-cuts-across-fort-worth/" target="_blank" rel="noopener">KERA</a> &middot; <a href="https://fortworthreport.org/2026/09/23/trinity-metro-decreases-spending-in-204-5m-budget-cuts-some-programs/" target="_blank" rel="noopener">Fort Worth Report</a> &middot; <a href="https://www.papercitymag.com/culture/anette-landeros-fort-worth-trinity-metro-world-cup/" target="_blank" rel="noopener">PaperCity, tax comparison</a></p>
+        </div>
+    </article>
+    <article class="entry" id="schools">
+        <div class="entry-head"><h2>Who runs the schools</h2><span class="entry-level lvl-school">School district</span></div>
+        <div class="entry-body">
+            <p class="big-q">If local schools struggle for years, should the state be able to replace the board you elected?</p>
+            <p>In March 2026 the state installed its own superintendent and a nine-member board to run Fort Worth ISD. The trigger was one campus with five failing ratings in a row. The state also pointed to the wider record: about one in three students reads at grade level. The elected trustees still hold their titles, but not their power.</p><p>That could change soon. Governor-elect Gina Hinojosa has said she wants to end state takeovers, though in November she said each district would be evaluated separately and gave no timetable for Fort Worth.</p>
+            <div class="sides">
+                <div class="side"><h3>The case for the takeover</h3>Supporters say students could not keep waiting. Board president Pete Geren put it this way: "We failed our kids for over a decade."</div>
+                <div class="side"><h3>The case against it</h3>Opponents say voters lost their voice over one campus, which had already closed, and that state test scores are too narrow a reason to set aside an election.</div>
+            </div>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Who decides</dt><dd>For now, the state education commissioner, who is appointed by the governor. The Focus on Fort Worth trek covers the full story in Section 8.</dd></div>
+                <div class="fact-row"><dt>Watch for</dt><dd>The new governor's choice of education commissioner in early 2027.</dd></div>
+            </dl>
+            <div class="pro-tip"><strong>Think it through:</strong> Accountability to voters and accountability for results are both good things. Which should win when they conflict?</div>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://fortworthreport.org/2026/03/24/some-of-fort-worths-top-leaders-named-to-isd-board-of-managers/" target="_blank" rel="noopener">Fort Worth Report</a> &middot; <a href="https://tea.texas.gov/about-tea/newsroom/texas-education-agency-appoints-board-managers-and-names-new-superintendent-lead-fort-worth-isd" target="_blank" rel="noopener">Texas Education Agency</a> &middot; <a href="https://www.texastribune.org/2026/11/06/texas-school-takeovers-board-managers-gina-hinojosa/" target="_blank" rel="noopener">Texas Tribune</a> &middot; <a href="https://dallasexpress.com/tarrant/are-tea-takeovers-coming-to-an-end/" target="_blank" rel="noopener">Dallas Express</a></p>
+        </div>
+    </article>
+    <article class="entry" id="dates">
+        <div class="entry-head"><h2>What happens next</h2><span class="entry-level lvl-any">Spring 2027</span></div>
+        <div class="entry-body">
+            <p>Mayor Mattie Parker is not running again, so the city will elect a new mayor. All ten council seats are on the same ballot. Nearly every city issue on this page is a question you can ask a candidate.</p>
+            <dl class="fact-rows">
+                <div class="fact-row"><dt>Jan. 1</dt><dd>New county judge and commissioners take office.</dd></div>
+                <div class="fact-row"><dt>Jan. 12</dt><dd>Second public hearing on the data center pause (tentative).</dd></div>
+                <div class="fact-row"><dt>Jan. 13 to Feb. 12</dt><dd>Candidates file to run for mayor and city council.</dd></div>
+                <div class="fact-row"><dt>February</dt><dd>Possible final vote on the data center pause. Panther Island channel work due to begin.</dd></div>
+                <div class="fact-row"><dt>May 1</dt><dd>Election day for mayor and city council. Check your registration, the deadline to register, and polling places with <a href="https://www.tarrantcountytx.gov/en/elections.html" target="_blank" rel="noopener">Tarrant County Elections</a>.</dd></div>
+            </dl>
+            <p class="srcs"><strong>Sources:</strong> <a href="https://www.fortworthtexas.gov/departments/citysecretary/elections" target="_blank" rel="noopener">City Secretary, 2027 election</a> &middot; <a href="https://www.fortworthtexas.gov/departments/city-manager/datacenters" target="_blank" rel="noopener">City data center timeline</a></p>
+        </div>
+    </article>
+    <article class="entry" id="terms">
+        <div class="entry-head"><h2>Words you will hear</h2><span class="entry-level lvl-any">Glossary</span></div>
+        <div class="entry-body"><dl class="fact-rows">
+            <div class="fact-row"><dt>General fund</dt><dd>The city's main checking account. It pays for everyday services such as police, fire, parks, and libraries.</dd></div>
+            <div class="fact-row"><dt>Bond</dt><dd>Money a government borrows for big projects and repays over many years, usually with voter approval.</dd></div>
+            <div class="fact-row"><dt>Appraisal</dt><dd>The official estimate of what a property is worth. Your tax bill is that value, minus exemptions, times the tax rate.</dd></div>
+            <div class="fact-row"><dt>Zoning</dt><dd>Rules about what can be built where.</dd></div>
+            <div class="fact-row"><dt>Moratorium</dt><dd>A temporary pause, often used to buy time to write new rules.</dd></div>
+            <div class="fact-row"><dt>Special district</dt><dd>A government with one job, such as water or transit, and its own board and funding.</dd></div>
+        </dl></div>
+    </article>
+    <section class="checklist" aria-label="Pick an issue">
+        <h2>Pick one issue and make it yours</h2>
+        <div class="ck-sub">About an hour, start to finish</div>
+        <ul>
+            <li><strong>Choose the issue that touches your life.</strong> Rent, a commute, a street that floods.</li>
+            <li><strong>Read one linked source all the way through.</strong> Write down one fact that surprised you.</li>
+            <li><strong>Argue the side you disagree with.</strong> Write two sentences its supporters would call fair.</li>
+            <li><strong>Name the decider.</strong> Which government, which body, and when it meets next.</li>
+            <li><strong>Write the question you would ask at the microphone.</strong> One sentence. Then consider going and asking it.</li>
+        </ul>
+    </section>
+    <article class="entry">
+        <div class="entry-head"><h2>Keep going</h2><span class="entry-level lvl-any">Next steps</span></div>
+        <div class="entry-body"><dl class="fact-rows">
+            <div class="fact-row"><dt>The players</dt><dd><a href="https://jaredalanstewart.com/texas-govt-modules/Focus%20on%20Fort%20Worth%20(Trailblazer%20Trek).html" target="_blank" rel="noopener">Focus on Fort Worth</a>: who holds power here and how they got it.</dd></div>
+            <div class="fact-row"><dt>The how-to</dt><dd><a href="https://jaredalanstewart.com/show-up-fort-worth.html" target="_blank" rel="noopener">Show Up in Fort Worth</a>: meeting times, how to speak, and how to find your council district.</dd></div>
+            <div class="fact-row"><dt>The news</dt><dd><a href="https://fortworthreport.org/" target="_blank" rel="noopener">Fort Worth Report</a> and <a href="https://www.keranews.org/" target="_blank" rel="noopener">KERA News</a> are both free to read.</dd></div>
+        </dl></div>
+    </article>
+</main>
+<footer>
+    <strong>Jared Alan Stewart</strong><br>
+    Government Faculty &middot; Tarrant County College &middot; Fort Worth, Texas<br>
+    All projects shared freely as open educational resources.<br>
+    <a href="mailto:jared.stewart@tccd.edu">jared.stewart@tccd.edu</a>
+    <div class="footer-quote">Decisions are made by those who show up.</div>
+</footer>
+<script>
+/* Nav: center the active link on load; show a fade cue while more links sit off-screen. */
+(function () {
+    var nav = document.querySelector('.quicknav');
+    var inner = nav && nav.querySelector('.quicknav-inner');
+    if (!inner) return;
+    var active = inner.querySelector('a[aria-current]');
+    if (active) {
+        var delta = active.getBoundingClientRect().left - inner.getBoundingClientRect().left;
+        inner.scrollLeft += delta - (inner.clientWidth - active.offsetWidth) / 2;
+    }
+    function fade() {
+        var more = inner.scrollWidth - inner.clientWidth - inner.scrollLeft > 8;
+        nav.classList.toggle('qn-overflow-right', more);
+    }
+    inner.addEventListener('scroll', fade, { passive: true });
+    window.addEventListener('resize', fade);
+    fade();
+})();
+</script>
+</body>
+</html>
