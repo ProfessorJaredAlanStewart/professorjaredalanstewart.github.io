@@ -13,14 +13,14 @@
 <meta property="og:site_name" content="Jared Alan Stewart">
 <meta property="og:title" content="Jared Alan Stewart — Civic Education, Open to All">
 <meta property="og:description" content="Decisions are made by those who show up. Free civic education projects, simulations, and open resources from Fort Worth, Texas.">
-<meta property="og:image" content="https://jaredalanstewart.com/og-card.jpg">
+<meta property="og:image" content="https://jaredalanstewart.com/og-city-hall.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Professor Jared Alan Stewart at the JFK memorial in Fort Worth">
+<meta property="og:image:alt" content="Professor Jared Alan Stewart in front of Fort Worth City Hall">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jared Alan Stewart — Civic Education, Open to All">
 <meta name="twitter:description" content="Free, open civic education tools for American and Texas government — open to all, meant for all.">
-<meta name="twitter:image" content="https://jaredalanstewart.com/og-card.jpg">
+<meta name="twitter:image" content="https://jaredalanstewart.com/og-city-hall.jpg">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -346,13 +346,17 @@ body {
 }
 .hero-photo-side {
     position: absolute; top: 0; right: 0; bottom: 0; width: 52%;
-    background: url('jared-jfk.webp') 62% 34% / cover no-repeat;
+    background: url('jared-city-hall.webp') 50% 97% / cover no-repeat;
     clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
 }
 .hero-photo-side::after {
     content: '';
     position: absolute; inset: 0;
     background: linear-gradient(100deg, rgba(56,33,95,0.85) 0%, rgba(56,33,95,0.18) 45%, rgba(36,19,65,0.30) 100%);
+}
+/* tighter crop on laptops/tablets so the caption clears the boots */
+@media (max-width: 1500px) {
+    .hero-photo-side { background-size: 130% auto; background-position: 80% 95%; }
 }
 .hero-stripe {
     position: absolute; top: 0; right: 0; bottom: 0; width: 52%;
@@ -1208,7 +1212,7 @@ footer a:hover { text-decoration: underline; }
 
 @media (max-width: 860px) {
     .hero { min-height: unset; display: block; }
-    .hero-photo-side { position: relative; width: 100%; height: 380px; clip-path: polygon(0 14%, 100% 0, 100% 100%, 0 100%); }
+    .hero-photo-side { position: relative; width: 100%; height: 380px; background-size: max(100%, 663px) auto; background-position: 75% 96%; clip-path: polygon(0 14%, 100% 0, 100% 100%, 0 100%); }
     .hero-stripe { display: none; }
     .hero-inner { padding: 64px 24px 36px; }
     .hero-content { max-width: 100%; }
@@ -1415,7 +1419,7 @@ footer a:hover { text-decoration: underline; }
 
 <header class="hero">
     <div class="hero-star"></div>
-    <div class="hero-photo-side"></div>
+    <div class="hero-photo-side" role="img" aria-label="Jared Alan Stewart in a cowboy hat, arms crossed, in front of Fort Worth City Hall"></div>
     <div class="hero-stripe"></div>
     <div class="hero-inner">
         <div class="hero-content">
@@ -1429,7 +1433,7 @@ footer a:hover { text-decoration: underline; }
             </p>
         </div>
     </div>
-    <div class="hero-photo-caption">JFK, cast in bronze. Me, cast in pale.</div>
+    <div class="hero-photo-caption">Came to feed the pigeons. Stayed for the zoning variance.</div>
 </header>
 
 <div class="fuse-strip" aria-hidden="true"></div>
